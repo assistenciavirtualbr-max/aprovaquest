@@ -124,5 +124,204 @@
         ]
       }
     ]
+  },
+  {
+    "id": "tjsp_escrevente",
+    "nome": "TJSP - Tribunal de Justiça de São Paulo",
+    "cargo": "Escrevente Técnico Judiciário",
+    "banca": "VUNESP",
+    "ano": 2024,
+    "modulos": [
+      {
+        "nome": "Bloco I - Língua Portuguesa",
+        "disciplinas": [
+          {
+            "nome": "Língua Portuguesa",
+            "topicos": [
+              "Análise, compreensão e interpretação de textos",
+              "Ortografia, acentuação gráfica e crase",
+              "Concordância verbal e nominal",
+              "Regência verbal e nominal",
+              "Pontuação e colocação pronominal"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Bloco II - Conhecimentos em Direito",
+        "disciplinas": [
+          {
+            "nome": "Direito Penal",
+            "topicos": [
+              "Crimes contra a Administração Pública (arts. 312 a 327)",
+              "Crimes contra a Fé Pública (arts. 293 a 305)",
+              "Crimes contra a Administração da Justiça (arts. 339 a 347)"
+            ]
+          },
+          {
+            "nome": "Direito Processual Penal",
+            "topicos": [
+              "Citação e intimação no processo penal",
+              "Prazos processuais penais",
+              "Juizados Especiais Criminais (Lei 9.099/1995)"
+            ]
+          },
+          {
+            "nome": "Direito Processual Civil",
+            "topicos": [
+              "Atos processuais, prazos, citação e intimação",
+              "Tutela provisória e recursos",
+              "Juizados Especiais Cíveis (Lei 9.099/1995)"
+            ]
+          },
+          {
+            "nome": "Direito Constitucional",
+            "topicos": [
+              "Direitos e Garantias Fundamentais (Art. 5º da CF/88)",
+              "Administração Pública e Servidores Públicos (Arts. 37 a 41)",
+              "Poder Judiciário (Arts. 92 a 126)"
+            ]
+          },
+          {
+            "nome": "Direito Administrativo",
+            "topicos": [
+              "Estatuto dos Funcionários Públicos Civis do Estado de SP (Lei 10.261/68)",
+              "Improbidade Administrativa (Lei 8.429/92)",
+              "Atos administrativos e poderes da Administração"
+            ]
+          },
+          {
+            "nome": "Normas da Corregedoria Geral da Justiça",
+            "topicos": [
+              "Função correicional e ofícios de justiça",
+              "Processo eletrônico, prazos e certidões",
+              "Atos do escrevente e livro de registros"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Bloco III - Conhecimentos Gerais",
+        "disciplinas": [
+          {
+            "nome": "Raciocínio Lógico",
+            "topicos": [
+              "Estruturas lógicas e lógica de argumentação",
+              "Proposições, conectivos e tabelas-verdade",
+              "Sequências, análise combinatória e probabilidade"
+            ]
+          },
+          {
+            "nome": "Matemática",
+            "topicos": [
+              "Operações com números reais, porcentagem e juros",
+              "Razão, proporção e regra de três simples e composta",
+              "Equações de 1º e 2º graus e geometria básica"
+            ]
+          },
+          {
+            "nome": "Informática",
+            "topicos": [
+              "Windows 10/11 e gerenciamento de arquivos",
+              "Microsoft Word e Excel (fórmulas, atalhos e recursos)",
+              "Correio eletrônico, navegadores e segurança da informação"
+            ]
+          },
+          {
+            "nome": "Atualidades e Direitos da Pessoa com Deficiência",
+            "topicos": [
+              "Estatuto da Pessoa com Deficiência (Lei 13.146/2015)",
+              "Acessibilidade e atendimento prioritário"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "trt_nacional",
+    "nome": "TRT - Tribunais Regionais do Trabalho (Nacional)",
+    "cargo": "Técnico e Analista Judiciário",
+    "banca": "FCC / FGV / Cebraspe",
+    "ano": 2025,
+    "modulos": [
+      {
+        "nome": "Conhecimentos Básicos",
+        "disciplinas": [
+          {
+            "nome": "Língua Portuguesa",
+            "topicos": [
+              "Compreensão e interpretação de textos",
+              "Coesão, coerência e reescrita de frases",
+              "Concordância, regência, crase e pontuação"
+            ]
+          },
+          {
+            "nome": "Raciocínio Lógico-Matemático",
+            "topicos": [
+              "Lógica proposicional e equivalências",
+              "Porcentagem, razão, proporção e probabilidade",
+              "Análise de gráficos e tabelas"
+            ]
+          },
+          {
+            "nome": "Noções de Informática",
+            "topicos": [
+              "Sistemas operacionais, suítes de escritório e PJe",
+              "Segurança da informação e LGPD",
+              "Redes, nuvem e navegadores"
+            ]
+          },
+          {
+            "nome": "Legislação e Ética no Serviço Público",
+            "topicos": [
+              "Regimento Interno e Código de Ética",
+              "Estatuto da Pessoa com Deficiência (Lei 13.146/2015)",
+              "Sustentabilidade e acessibilidade no Judiciário"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Conhecimentos Específicos",
+        "disciplinas": [
+          {
+            "nome": "Direito do Trabalho",
+            "topicos": [
+              "Princípios e fontes do Direito do Trabalho",
+              "Relação de trabalho e relação de emprego",
+              "Jornada de trabalho, férias, 13º salário e aviso prévio",
+              "Rescisão do contrato de trabalho e FGTS",
+              "Direito Coletivo do Trabalho e greve"
+            ]
+          },
+          {
+            "nome": "Direito Processual do Trabalho",
+            "topicos": [
+              "Organização e competência da Justiça do Trabalho",
+              "Atos, termos, prazos e nulidades processuais",
+              "Audiência trabalhista, provas e rito sumaríssimo",
+              "Recursos trabalhistas e execução na CLT"
+            ]
+          },
+          {
+            "nome": "Direito Constitucional",
+            "topicos": [
+              "Direitos Sociais (Arts. 6º ao 11 da CF/88)",
+              "Organização do Estado e Administração Pública",
+              "Poder Judiciário e Justiça do Trabalho (Arts. 111 a 116)"
+            ]
+          },
+          {
+            "nome": "Direito Administrativo",
+            "topicos": [
+              "Regime Jurídico Único (Lei 8.112/1990)",
+              "Licitações e Contratos (Lei 14.133/2021)",
+              "Atos, poderes e responsabilidade civil do Estado"
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
