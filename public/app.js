@@ -1591,3 +1591,135 @@ if ('serviceWorker' in navigator) {
       });
   });
 }
+
+
+// ================= FLASHCARDS & MAPAS MENTAIS =================
+let estudosExtrasData = { flashcards: [], mapas_mentais: [] };
+let flashcardsFiltrados = [];
+let fcIndexAtual = 0;
+let fcMostrandoVerso = false;
+
+async function carregarEstudosExtras() {
+  try {
+    const resp = await fetch('./data/estudos_extras.json');
+    if (!resp.ok) throw new Error('Falha ao carregar estudos_extras.json');
+    estudosExtrasData = await resp.json();
+    popularFiltroMateriasFlashcards();
+    atualizarFlashcards();
+    renderizarMapasMentais();
+  } catch (err) {
+    console.warn('Erro ao carregar flashcards/mapas mentais:', err);
+  }
+}
+
+function popularFiltroMateriasFlashcards() {
+  const select = document.getElementById('fc-filtro-materia');
+  if (!select) return;
+  const materias = [...new Set(estudosExtrasData.flashcards.map((f) => f.materia))].sort();
+  select.innerHTML = '<option value="todas">Todas as Matérias</option>';
+  materias.forEach((m) => {
+    const opt = document.createElement('option');
+    opt.value = m;
+    opt.textContent = m;
+    select.appendChild(opt);
+  });
+}
+
+function atualizarFlashcards() {
+  const edital = document.getElementById('fc-filtro-edital')?.value || 'todos';
+  const materia = document.getElementById('fc-filtro-materia')?.value || 'todas';
+
+  flashcardsFiltrados = estudosExtrasData.flashcards.filter((f) => {
+    const matchEdital = edital === 'todos' || f.edital === edital;
+    const matchMateria = materia === 'todas' || f.materia === materia;
+    return matchEdital && matchMateria;
+  });
+
+  fcIndexAtual = 0;
+  fcMostrandoVerso = false;
+  renderizarFlashcardAtual();
+}
+
+function renderizarFlashcardAtual() {
+  const textoEl = document.getElementById('fc-texto');
+  const materiaEl = document.getElementById('fc-badge-materia');
+  const ladoEl = document.getElementById('fc-badge-lado');
+  const contadorEl = document.getElementById('fc-contador');
+  if (!textoEl || !materiaEl || !ladoEl || !contadorEl) return;
+
+  if (flashcardsFiltrados.length === 0) {
+    materiaEl.textContent = 'Sem resultados';
+    ladoEl.textContent = '—';
+    textoEl.textContent = 'Nenhum flashcard encontrado para esse filtro.';
+    contadorEl.textContent = '0 / 0';
+    return;
+  }
+
+  const card = flashcardsFiltrados[fcIndexAtual];
+  materiaEl.textContent = card.materia;
+  ladoEl.textContent = fcMostrandoVerso ? 'VERSO (Resposta)' : 'FRENTE (Toque para virar)';
+  textoEl.textContent = fcMostrandoVerso ? card.verso : card.frente;
+  contadorEl.textContent = `${fcIndexAtual + 1} / ${flashcardsFiltrados.length}`;
+}
+
+function virarFlashcard() {
+  if (flashcardsFiltrados.length === 0) return;
+  fcMostrandoVerso = !fcMostrandoVerso;
+  renderizarFlashcardAtual();
+}
+
+function navegarFlashcard(delta) {
+  if (flashcardsFiltrados.length === 0) return;
+  fcIndexAtual = (fcIndexAtual + delta + flashcardsFiltrados.length) % flashcardsFiltrados.length;
+  fcMostrandoVerso = false;
+  renderizarFlashcardAtual();
+}
+
+function renderizarMapasMentais() {
+  const container = document.getElementById('mm-lista');
+  if (!container) return;
+  const edital = document.getElementById('mm-filtro-edital')?.value || 'todos';
+
+  const mapas = estudosExtrasData.mapas_mentais.filter(
+    (m) => edital === 'todos' || m.edital === edital
+  );
+
+  if (mapas.length === 0) {
+    container.innerHTML =
+      '<p class="text-sm text-slate-500 col-span-full text-center py-8">Nenhum mapa mental encontrado para este edital.</p>';
+    return;
+  }
+
+  container.innerHTML = mapas
+    .map(
+      (mapa) => `
+      <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 p-5 space-y-4">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-700 dark:bg-emerald-900/50 dark:text-emerald-300 mb-1.5">${mapa.materia}</span>
+            <h3 class="text-base font-bold text-slate-900 dark:text-white">${mapa.titulo}</h3>
+          </div>
+        </div>
+        <div class="space-y-3 border-l-2 border-emerald-400 dark:border-emerald-600 pl-4">
+          ${mapa.ramos
+            .map(
+              (ramo) => `
+              <div class="bg-white dark:bg-slate-900 rounded-xl p-3.5 border border-slate-200/80 dark:border-slate-700/80 shadow-xs">
+                <h4 class="text-sm font-bold text-emerald-700 dark:text-emerald-400 mb-1.5">↳ ${ramo.titulo}</h4>
+                <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+                  ${ramo.itens.map((item) => `<li>${item}</li>`).join('')}
+                </ul>
+              </div>
+            `
+            )
+            .join('')}
+        </div>
+      </div>
+    `
+    )
+    .join('');
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  carregarEstudosExtras();
+});

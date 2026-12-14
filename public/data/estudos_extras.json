@@ -1,0 +1,373 @@
+{
+  "flashcards": [
+    {
+      "id": "fc_tjsp_1",
+      "edital": "tjsp_escrevente",
+      "materia": "Língua Portuguesa",
+      "frente": "Quando ocorre crase obrigatória antes de pronomes demonstrativos?",
+      "verso": "Antes de 'aquele(s)', 'aquela(s)' e 'aquilo' quando o termo regente exigir a preposição 'a'. Ex.: Dirigiu-se àquela vara cível."
+    },
+    {
+      "id": "fc_tjsp_2",
+      "edital": "tjsp_escrevente",
+      "materia": "Língua Portuguesa",
+      "frente": "Qual a regra de concordância do verbo 'haver' no sentido de existir?",
+      "verso": "É impessoal (sem sujeito) e permanece sempre na 3ª pessoa do singular. Ex.: 'Havia muitos processos' (nunca 'haviam')."
+    },
+    {
+      "id": "fc_tjsp_3",
+      "edital": "tjsp_escrevente",
+      "materia": "Direito Penal",
+      "frente": "Qual a diferença entre Peculato (art. 312) e Concussão (art. 316)?",
+      "verso": "Peculato: apropriar-se ou desviar bem/valor público de que tem posse em razão do cargo. Concussão: exigir vantagem indevida em razão da função."
+    },
+    {
+      "id": "fc_tjsp_4",
+      "edital": "tjsp_escrevente",
+      "materia": "Direito Penal",
+      "frente": "O que caracteriza a Prevaricação (art. 319 do CP)?",
+      "verso": "Retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal."
+    },
+    {
+      "id": "fc_tjsp_5",
+      "edital": "tjsp_escrevente",
+      "materia": "Direito Processual Penal",
+      "frente": "Como é feita a citação do réu que se oculta para não ser citado (art. 362 CPP)?",
+      "verso": "Por hora certa, na forma estabelecida no Código de Processo Civil, após certidão do oficial de justiça."
+    },
+    {
+      "id": "fc_tjsp_6",
+      "edital": "tjsp_escrevente",
+      "materia": "Direito Processual Civil",
+      "frente": "Como são contados os prazos processuais em dias no CPC/2015 (art. 219)?",
+      "verso": "Computam-se somente os dias úteis. O recesso forense suspende os prazos de 20 de dezembro a 20 de janeiro (art. 220)."
+    },
+    {
+      "id": "fc_tjsp_7",
+      "edital": "tjsp_escrevente",
+      "materia": "Direito Constitucional",
+      "frente": "Quais são as hipóteses de entrada na casa sem consentimento do morador (art. 5º, XI, CF)?",
+      "verso": "A qualquer hora: flagrante delito, desastre ou para prestar socorro. Durante o dia: por determinação judicial."
+    },
+    {
+      "id": "fc_tjsp_8",
+      "edital": "tjsp_escrevente",
+      "materia": "Direito Administrativo",
+      "frente": "Quais são as 6 penas disciplinares da Lei 10.261/68 (Estatuto SP, art. 251)?",
+      "verso": "Repreensão, suspensão, multa, demissão, demissão a bem do serviço público e cassação de aposentadoria ou disponibilidade."
+    },
+    {
+      "id": "fc_tjsp_9",
+      "edital": "tjsp_escrevente",
+      "materia": "Normas da Corregedoria Geral da Justiça",
+      "frente": "Em que consiste a função correicional nas Normas da Corregedoria (NSCGJ)?",
+      "verso": "Na orientação, reorganização e fiscalização dos órgãos e serviços judiciários de primeira instância."
+    },
+    {
+      "id": "fc_tjsp_10",
+      "edital": "tjsp_escrevente",
+      "materia": "Raciocínio Lógico",
+      "frente": "Qual é a equivalência contrapositiva de 'Se P, então Q' (P → Q)?",
+      "verso": "'Se não Q, então não P' (~Q → ~P). Outra equivalência clássica é '~P ou Q'."
+    },
+    {
+      "id": "fc_tjsp_11",
+      "edital": "tjsp_escrevente",
+      "materia": "Informática",
+      "frente": "Qual a diferença entre =MÁXIMO(A1:A10) e =MAIOR(A1:A10; k) no Excel?",
+      "verso": "=MÁXIMO retorna diretamente o maior valor do intervalo. =MAIOR exige o parâmetro 'k' para indicar a k-ésima maior posição."
+    },
+    {
+      "id": "fc_tjsp_12",
+      "edital": "tjsp_escrevente",
+      "materia": "Atualidades e Direitos da Pessoa com Deficiência",
+      "frente": "O que garante o art. 9º da Lei 13.146/2015 (Estatuto da Pessoa com Deficiência)?",
+      "verso": "Atendimento prioritário, incluindo proteção e socorro em quaisquer circunstâncias e disponibilização de recursos de acessibilidade."
+    },
+
+    {
+      "id": "fc_trt_1",
+      "edital": "trt_nacional",
+      "materia": "Direito do Trabalho",
+      "frente": "Quais são os 5 requisitos cumulativos da relação de emprego (arts. 2º e 3º da CLT)?",
+      "verso": "Pessoa física, pessoalidade, não eventualidade (habitualidade), onerosidade e subordinação jurídica. (Exclusividade NÃO é requisito)."
+    },
+    {
+      "id": "fc_trt_2",
+      "edital": "trt_nacional",
+      "materia": "Direito do Trabalho",
+      "frente": "Qual o limite constitucional da jornada normal e o adicional mínimo de horas extras?",
+      "verso": "8 horas diárias e 44 horas semanais (art. 7º, XIII, CF). Adicional mínimo de 50% sobre a hora normal (art. 7º, XVI, CF)."
+    },
+    {
+      "id": "fc_trt_3",
+      "edital": "trt_nacional",
+      "materia": "Direito do Trabalho",
+      "frente": "Qual o horário do trabalho noturno urbano e seu adicional na CLT?",
+      "verso": "Das 22h de um dia às 5h do dia seguinte, com adicional mínimo de 20% e hora noturna reduzida (52min30s)."
+    },
+    {
+      "id": "fc_trt_4",
+      "edital": "trt_nacional",
+      "materia": "Direito Processual do Trabalho",
+      "frente": "A Justiça do Trabalho possui competência criminal (penal)?",
+      "verso": "Não! Conforme o STF (ADI 3684), crimes contra a organização do trabalho são julgados pela Justiça Federal (art. 109, VI, CF)."
+    },
+    {
+      "id": "fc_trt_5",
+      "edital": "trt_nacional",
+      "materia": "Direito Processual do Trabalho",
+      "frente": "Quais são as principais regras do Rito Sumaríssimo na CLT (art. 852-A)?",
+      "verso": "Valor da causa até 40 salários mínimos; exclui Administração Pública direta/autárquica/fundacional; não cabe citação por edital; máximo de 2 testemunhas por parte."
+    },
+    {
+      "id": "fc_trt_6",
+      "edital": "trt_nacional",
+      "materia": "Direito Constitucional",
+      "frente": "Qual o prazo de prescrição dos créditos trabalhistas (art. 7º, XXIX, CF)?",
+      "verso": "5 anos para trabalhadores urbanos e rurais, até o limite de 2 anos após a extinção do contrato de trabalho."
+    },
+    {
+      "id": "fc_trt_7",
+      "edital": "trt_nacional",
+      "materia": "Direito Administrativo",
+      "frente": "Quais são as 7 formas de provimento de cargo público na Lei 8.112/90 (art. 8º)?",
+      "verso": "Nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução."
+    },
+    {
+      "id": "fc_trt_8",
+      "edital": "trt_nacional",
+      "materia": "Língua Portuguesa",
+      "frente": "Qual o valor semântico do conectivo 'conquanto'?",
+      "verso": "Concessivo (equivalente a 'embora', 'ainda que', 'mesmo que')."
+    },
+    {
+      "id": "fc_trt_9",
+      "edital": "trt_nacional",
+      "materia": "Noções de Informática",
+      "frente": "O que garante a assinatura digital com certificado ICP-Brasil no PJe?",
+      "verso": "Autenticidade (autoria), integridade (não alteração do documento) e não repúdio."
+    },
+    {
+      "id": "fc_trt_10",
+      "edital": "trt_nacional",
+      "materia": "Legislação e Ética no Serviço Público",
+      "frente": "O que determina a Resolução CNJ nº 401/2021 nos Tribunais?",
+      "verso": "Garantia plena de acessibilidade arquitetônica, comunicacional, atitudinal e tecnológica às pessoas com deficiência no Judiciário."
+    },
+
+    {
+      "id": "fc_caixa_1",
+      "edital": "caixa_tecnico_bancario",
+      "materia": "Conhecimentos Bancários",
+      "frente": "Qual a função do Conselho Monetário Nacional (CMN) no SFN?",
+      "verso": "É o órgão normativo máximo do Sistema Financeiro Nacional; formula a política da moeda e do crédito, sem executar operações bancárias."
+    },
+    {
+      "id": "fc_caixa_2",
+      "edital": "caixa_tecnico_bancario",
+      "materia": "Matemática Financeira",
+      "frente": "Qual a diferença entre os sistemas de amortização SAC e Price?",
+      "verso": "SAC: amortização constante e prestações decrescentes. Price: prestações constantes, amortização crescente e juros decrescentes."
+    },
+
+    {
+      "id": "fc_inss_1",
+      "edital": "inss_tecnico_seguro_social",
+      "materia": "Seguridade Social",
+      "frente": "Quais áreas compõem o tripé da Seguridade Social (art. 194 da CF)?",
+      "verso": "Saúde (direito de todos), Assistência Social (a quem dela necessitar) e Previdência Social (caráter contributivo)."
+    },
+    {
+      "id": "fc_inss_2",
+      "edital": "inss_tecnico_seguro_social",
+      "materia": "Direito Administrativo",
+      "frente": "Quais são os 5 princípios expressos da Administração Pública (art. 37, CF)?",
+      "verso": "LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência."
+    }
+  ],
+  "mapas_mentais": [
+    {
+      "id": "mm_tjsp_penal",
+      "edital": "tjsp_escrevente",
+      "materia": "Direito Penal",
+      "titulo": "Crimes contra a Administração Pública (CP, arts. 312-327)",
+      "ramos": [
+        {
+          "titulo": "Peculato (art. 312)",
+          "itens": [
+            "Apropriação: posse lícita prévia em razão do cargo",
+            "Desvio: dar destinação diversa em proveito próprio/alheio",
+            "Furto (art. 312, §1º): sem posse prévia, valendo-se da facilidade do cargo",
+            "Culposo (§2º): reparação do dano antes da sentença extingue a punibilidade"
+          ]
+        },
+        {
+          "titulo": "Concussão vs. Corrupção Passiva",
+          "itens": [
+            "Concussão (art. 316): EXIGIR vantagem indevida",
+            "Corrupção Passiva (art. 317): SOLICITAR, RECEBER ou ACEITAR PROMESSA",
+            "Excesso de Exação (art. 316, §1º): exigir tributo que sabe indevido"
+          ]
+        },
+        {
+          "titulo": "Prevaricação (art. 319)",
+          "itens": [
+            "Retardar, deixar de praticar ou praticar contra lei",
+            "Finalidade específica: satisfazer interesse ou sentimento pessoal",
+            "Não há vantagem indevida negociada com terceiro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mm_tjsp_nscgj",
+      "edital": "tjsp_escrevente",
+      "materia": "Normas da Corregedoria Geral da Justiça",
+      "titulo": "Organização dos Ofícios de Justiça e Função Correicional",
+      "ramos": [
+        {
+          "titulo": "Função Correicional",
+          "itens": [
+            "Orientação, reorganização e fiscalização da 1ª instância",
+            "Exercida pelo Corregedor-Geral e Juízes Corregedores Permanentes",
+            "Correições ordinárias, extraordinárias e visitas correicionais"
+          ]
+        },
+        {
+          "titulo": "Atos do Escrevente e Processo Eletrônico",
+          "itens": [
+            "Assinatura digital obrigatória nos termos lavrados",
+            "Controle rigoroso de prazos, carga e certidões",
+            "Segredo de justiça: acesso restrito às partes e procuradores habilitados"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mm_tjsp_portugues",
+      "edital": "tjsp_escrevente",
+      "materia": "Língua Portuguesa",
+      "titulo": "Pontos-Chave da Banca VUNESP",
+      "ramos": [
+        {
+          "titulo": "Crase",
+          "itens": [
+            "Obrigatória: àquela, àquele, àquilo (com regência de 'a')",
+            "Proibida: antes de verbo, masculino, pronome pessoal ('ela') e 'a' singular + plural"
+          ]
+        },
+        {
+          "titulo": "Concordância Verbal",
+          "itens": [
+            "Haver (existir) e Fazer (tempo decorrido): impessoais (singular)",
+            "Existir / Ocorrer / Acontecer: concordam com o sujeito",
+            "VTD + SE (apassivador): concorda com o sujeito paciente ('Alugam-se salas')"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mm_trt_trabalho",
+      "edital": "trt_nacional",
+      "materia": "Direito do Trabalho",
+      "titulo": "Relação de Emprego e Jornada (CLT + CF/88)",
+      "ramos": [
+        {
+          "titulo": "Requisitos do Empregado (art. 3º CLT)",
+          "itens": [
+            "Pessoa física (PF)",
+            "Pessoalidade (intuitu personae)",
+            "Não eventualidade (habitualidade)",
+            "Onerosidade (salário)",
+            "Subordinação jurídica (não confundir com exclusividade)"
+          ]
+        },
+        {
+          "titulo": "Jornada e Descanso",
+          "itens": [
+            "Limite: 8h/dia e 44h/semana (art. 7º, XIII, CF)",
+            "Hora extra: adicional mínimo de 50%",
+            "Intervalo > 6h: 1h a 2h; entre 4h e 6h: 15 min",
+            "Noturno urbano: 22h às 5h (adicional 20%, hora 52min30s)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mm_trt_proc_trabalho",
+      "edital": "trt_nacional",
+      "materia": "Direito Processual do Trabalho",
+      "titulo": "Competência e Ritos na Justiça do Trabalho",
+      "ramos": [
+        {
+          "titulo": "Competência (art. 114 CF)",
+          "itens": [
+            "Relações de trabalho, greve e representação sindical",
+            "Dano moral/patrimonial decorrente da relação de trabalho",
+            "NÃO julga ações penais (competência da Justiça Federal)"
+          ]
+        },
+        {
+          "titulo": "Rito Sumaríssimo (arts. 852-A a 852-I)",
+          "itens": [
+            "Valor da causa: até 40 salários mínimos",
+            "Exclui Administração Pública direta, autárquica e fundacional",
+            "Vedada citação por edital; máximo 2 testemunhas por parte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mm_caixa_sf",
+      "edital": "caixa_tecnico_bancario",
+      "materia": "Conhecimentos Bancários",
+      "titulo": "Sistema Financeiro Nacional (SFN)",
+      "ramos": [
+        {
+          "titulo": "Órgãos Normativos",
+          "itens": [
+            "CMN: órgão máximo, define política monetária e de crédito",
+            "CNSP: seguros privados; CNPC: previdência complementar"
+          ]
+        },
+        {
+          "titulo": "Entidades Supervisoras",
+          "itens": [
+            "BACEN: executa política monetária, fiscaliza bancos, emite moeda",
+            "CVM: fiscaliza mercado de valores mobiliários (ações, debêntures)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mm_inss_seguridade",
+      "edital": "inss_tecnico_seguro_social",
+      "materia": "Seguridade Social",
+      "titulo": "Tripé da Seguridade Social (CF, art. 194)",
+      "ramos": [
+        {
+          "titulo": "Saúde",
+          "itens": [
+            "Direito de todos e dever do Estado",
+            "Independe de contribuição"
+          ]
+        },
+        {
+          "titulo": "Assistência Social",
+          "itens": [
+            "Prestada a quem dela necessitar (BPC/LOAS)",
+            "Independe de contribuição"
+          ]
+        },
+        {
+          "titulo": "Previdência Social",
+          "itens": [
+            "Caráter contributivo e filiação obrigatória",
+            "Preservação do equilíbrio financeiro e atuarial"
+          ]
+        }
+      ]
+    }
+  ]
+}

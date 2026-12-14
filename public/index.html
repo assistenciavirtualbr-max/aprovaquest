@@ -98,6 +98,12 @@
         <button onclick="navegarPara('edital')" id="nav-edital" class="nav-item px-3.5 py-2 rounded-lg text-sm font-semibold flex items-center gap-2 transition-all">
           <i data-lucide="list-checks" class="w-4 h-4"></i> Edital Verticalizado
         </button>
+        <button onclick="navegarPara('flashcards')" id="nav-flashcards" class="nav-item px-3.5 py-2 rounded-lg text-sm font-semibold flex items-center gap-2 transition-all">
+          <i data-lucide="layers" class="w-4 h-4"></i> Flashcards
+        </button>
+        <button onclick="navegarPara('mapas')" id="nav-mapas" class="nav-item px-3.5 py-2 rounded-lg text-sm font-semibold flex items-center gap-2 transition-all">
+          <i data-lucide="git-branch" class="w-4 h-4"></i> Mapas Mentais
+        </button>
         <button onclick="navegarPara('caderno')" id="nav-caderno" class="nav-item px-3.5 py-2 rounded-lg text-sm font-semibold flex items-center gap-2 transition-all relative">
           <i data-lucide="book-open" class="w-4 h-4"></i> Caderno de Erros
           <span id="badge-caderno-topo" class="hidden absolute -top-1 -right-1 px-1.5 py-0.2 text-[10px] font-bold rounded-full bg-rose-500 text-white">0</span>
@@ -719,6 +725,85 @@
       </div>
     </section>
 
+    <!-- ================= VIEW 6: FLASHCARDS ================= -->
+    <section id="view-flashcards" class="view-panel hidden space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
+          <div>
+            <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+              <i data-lucide="layers" class="w-5 h-5 text-brand-600 dark:text-indigo-400"></i> Flashcards de Revisão Rápida
+            </h2>
+            <p class="text-sm text-slate-500 dark:text-slate-400">Toque no cartão para virar e testar sua memória ativa.</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <select id="fc-filtro-edital" onchange="atualizarFlashcards()" class="px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-medium">
+              <option value="todos">Todos os Editais</option>
+              <option value="tjsp_escrevente">TJSP - Escrevente</option>
+              <option value="trt_nacional">TRT - Nacional</option>
+              <option value="caixa_tecnico_bancario">Caixa - Técnico Bancário</option>
+              <option value="inss_tecnico_seguro_social">INSS - Técnico</option>
+            </select>
+            <select id="fc-filtro-materia" onchange="atualizarFlashcards()" class="px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-medium">
+              <option value="todas">Todas as Matérias</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="fc-container" class="max-w-2xl mx-auto">
+          <div id="fc-card" onclick="virarFlashcard()" class="cursor-pointer min-h-[240px] rounded-2xl p-6 sm:p-8 bg-gradient-to-br from-indigo-50 to-white dark:from-slate-800 dark:to-slate-900 border-2 border-indigo-200 dark:border-indigo-800/70 shadow-md flex flex-col justify-between transition-all hover:shadow-lg">
+            <div class="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
+              <span id="fc-badge-materia">Matéria</span>
+              <span id="fc-badge-lado">FRENTE (Toque para virar)</span>
+            </div>
+            <p id="fc-texto" class="text-lg sm:text-xl font-semibold text-slate-800 dark:text-slate-100 text-center my-6 leading-relaxed">
+              Carregando flashcards...
+            </p>
+            <div class="flex items-center justify-between text-xs text-slate-400">
+              <span id="fc-contador">0 / 0</span>
+              <span>Clique no card para alternar</span>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-center gap-3 mt-5">
+            <button onclick="navegarFlashcard(-1)" class="px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-sm font-semibold transition-all">
+              ← Anterior
+            </button>
+            <button onclick="virarFlashcard()" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold shadow-sm transition-all">
+              Virar Cartão
+            </button>
+            <button onclick="navegarFlashcard(1)" class="px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-sm font-semibold transition-all">
+              Próximo →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VIEW 7: MAPAS MENTAIS ================= -->
+    <section id="view-mapas" class="view-panel hidden space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+          <div>
+            <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+              <i data-lucide="git-branch" class="w-5 h-5 text-emerald-600 dark:text-emerald-400"></i> Mapas Mentais Esquematizados
+            </h2>
+            <p class="text-sm text-slate-500 dark:text-slate-400">Visualize os tópicos-chave conectados por disciplina.</p>
+          </div>
+          <select id="mm-filtro-edital" onchange="renderizarMapasMentais()" class="px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-medium">
+            <option value="todos">Todos os Editais</option>
+            <option value="tjsp_escrevente">TJSP - Escrevente</option>
+            <option value="trt_nacional">TRT - Nacional</option>
+            <option value="caixa_tecnico_bancario">Caixa - Técnico Bancário</option>
+            <option value="inss_tecnico_seguro_social">INSS - Técnico</option>
+          </select>
+        </div>
+
+        <div id="mm-lista" class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+          <!-- Renderizado via app.js -->
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <!-- ================= MODAL DO TUTOR IA ================= -->
@@ -868,6 +953,14 @@
     <button onclick="navegarPara('edital')" class="mobile-nav-btn flex flex-col items-center gap-1">
       <i data-lucide="list-checks" class="w-5 h-5"></i>
       <span>Edital</span>
+    </button>
+    <button onclick="navegarPara('flashcards')" class="mobile-nav-btn flex flex-col items-center gap-1">
+      <i data-lucide="layers" class="w-5 h-5"></i>
+      <span>Cards</span>
+    </button>
+    <button onclick="navegarPara('mapas')" class="mobile-nav-btn flex flex-col items-center gap-1">
+      <i data-lucide="git-branch" class="w-5 h-5"></i>
+      <span>Mapas</span>
     </button>
     <button onclick="navegarPara('caderno')" class="mobile-nav-btn flex flex-col items-center gap-1">
       <i data-lucide="book-open" class="w-5 h-5"></i>
