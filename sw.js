@@ -1,5 +1,5 @@
 // AprovaQuest Service Worker - PWA Offline Support
-const CACHE_NAME = 'aprovaquest-cache-v1';
+const CACHE_NAME = 'aprovaquest-cache-v2';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -13,6 +13,7 @@ const ASSETS_TO_CACHE = [
   './icons/favicon.png',
   './data/questoes.json',
   './data/editais.json',
+  './data/estudos_extras.json',
   'https://cdn.tailwindcss.com',
   'https://unpkg.com/lucide@latest'
 ];
