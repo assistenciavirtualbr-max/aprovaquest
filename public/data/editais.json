@@ -240,13 +240,13 @@
   },
   {
     "id": "trt_nacional",
-    "nome": "TRT - Tribunais Regionais do Trabalho (Nacional)",
-    "cargo": "Técnico e Analista Judiciário",
-    "banca": "FCC / FGV / Cebraspe",
+    "nome": "TRT - Todos os Tribunais Regionais do Trabalho (1ª a 24ª Região + TST)",
+    "cargo": "Técnico Judiciário e Analista Judiciário (Todas as Áreas)",
+    "banca": "FCC / FGV / Cebraspe / IBFC / AOCP",
     "ano": 2025,
     "modulos": [
       {
-        "nome": "Conhecimentos Básicos",
+        "nome": "Conhecimentos Básicos (Todos os Cargos)",
         "disciplinas": [
           {
             "nome": "Língua Portuguesa",
@@ -268,7 +268,7 @@
             "nome": "Noções de Informática",
             "topicos": [
               "Sistemas operacionais, suítes de escritório e PJe",
-              "Segurança da informação e LGPD",
+              "Segurança da informação, assinatura digital e LGPD",
               "Redes, nuvem e navegadores"
             ]
           },
@@ -276,30 +276,36 @@
             "nome": "Legislação e Ética no Serviço Público",
             "topicos": [
               "Regimento Interno e Código de Ética",
-              "Estatuto da Pessoa com Deficiência (Lei 13.146/2015)",
-              "Sustentabilidade e acessibilidade no Judiciário"
+              "Estatuto da Pessoa com Deficiência (Lei 13.146/2015) e Res. CNJ 401/2021",
+              "Sustentabilidade no Judiciário (Res. CNJ 400/2021)"
+            ]
+          },
+          {
+            "nome": "Gestão Pública",
+            "topicos": [
+              "Governança e planejamento estratégico no Judiciário",
+              "Qualidade no atendimento e melhoria contínua (PDCA)"
             ]
           }
         ]
       },
       {
-        "nome": "Conhecimentos Específicos",
+        "nome": "Conhecimentos Específicos (Núcleo Trabalhista e Jurídico)",
         "disciplinas": [
           {
             "nome": "Direito do Trabalho",
             "topicos": [
-              "Princípios e fontes do Direito do Trabalho",
-              "Relação de trabalho e relação de emprego",
-              "Jornada de trabalho, férias, 13º salário e aviso prévio",
-              "Rescisão do contrato de trabalho e FGTS",
-              "Direito Coletivo do Trabalho e greve"
+              "Princípios, fontes e relação de emprego",
+              "Jornada de trabalho, horas extras, férias, 13º e aviso prévio",
+              "Rescisão do contrato de trabalho, justa causa e FGTS",
+              "Terceirização (Súmula 331 TST) e Direito Coletivo"
             ]
           },
           {
             "nome": "Direito Processual do Trabalho",
             "topicos": [
-              "Organização e competência da Justiça do Trabalho",
-              "Atos, termos, prazos e nulidades processuais",
+              "Organização e competência da Justiça do Trabalho (Art. 114 CF)",
+              "Atos, termos, prazos em dias úteis (Art. 775 CLT) e nulidades",
               "Audiência trabalhista, provas e rito sumaríssimo",
               "Recursos trabalhistas e execução na CLT"
             ]
@@ -317,7 +323,28 @@
             "topicos": [
               "Regime Jurídico Único (Lei 8.112/1990)",
               "Licitações e Contratos (Lei 14.133/2021)",
-              "Atos, poderes e responsabilidade civil do Estado"
+              "Atos, poderes, improbidade e responsabilidade civil do Estado"
+            ]
+          },
+          {
+            "nome": "Direito Civil",
+            "topicos": [
+              "Parte Geral, prescrição e decadência",
+              "Obrigações, contratos e responsabilidade civil"
+            ]
+          },
+          {
+            "nome": "Direito Processual Civil",
+            "topicos": [
+              "Aplicação subsidiária ao Processo do Trabalho",
+              "Tutela provisória, recursos e cumprimento de sentença"
+            ]
+          },
+          {
+            "nome": "Direito Previdenciário",
+            "topicos": [
+              "RGPS, segurados e benefícios",
+              "Contribuições sociais decorrentes de sentenças trabalhistas"
             ]
           }
         ]
